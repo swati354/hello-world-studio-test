@@ -1,5 +1,5 @@
 import { AuthProvider, useAuth } from '@/hooks/useAuth';
-import logoUrl from '@/assets/logo.png';
+import { getAppBase } from '@uipath/uipath-typescript';
 
 function SignInGate() {
   const { isAuthenticated, isLoading, login, error } = useAuth();
@@ -32,7 +32,7 @@ function SignInGate() {
     <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 to-orange-50">
       <div className="flex flex-col items-center gap-6 rounded-2xl bg-white px-12 py-10 shadow-lg">
         <img
-          src={logoUrl}
+          src={`${getAppBase()}logo.png`}
           alt="Logo"
           width={200}
           height={200}
