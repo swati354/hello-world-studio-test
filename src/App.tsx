@@ -1,4 +1,5 @@
 import { AuthProvider, useAuth } from '@/hooks/useAuth';
+import logoUrl from '@/assets/logo.png';
 
 function SignInGate() {
   const { isAuthenticated, isLoading, login, error } = useAuth();
@@ -30,9 +31,13 @@ function SignInGate() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 to-orange-50">
       <div className="flex flex-col items-center gap-6 rounded-2xl bg-white px-12 py-10 shadow-lg">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full bg-orange-100">
-          <span className="text-3xl" aria-hidden="true">👋</span>
-        </div>
+        <img
+          src={logoUrl}
+          alt="Logo"
+          width={200}
+          height={200}
+          className="rounded-xl object-contain"
+        />
         <h1 className="text-4xl font-bold tracking-tight text-slate-900">Hello, World!</h1>
         <p className="max-w-xs text-center text-sm text-slate-500">
           Your UiPath Coded Web App is up and running.
